@@ -1,35 +1,49 @@
-<h3 id="stuck">The browser is stuck: links don't work &amp; typing in an address doesn't do anything.</h3>
-<p>Try <a href="http://support.apple.com/kb/ht5137">force-quitting the app</a> and opening it again.</p>
+##### Table of Contents  
+[I'm stuck on the loading screen](#stuck)  
+[Using Bridges](#bridges)  
+[Can I use this to access &lt;Netflix, Pandora, BBC streaming, other streaming service, etc.&gt;?](#streaming)  
+[How do I access &lt;Silk Road, BlackMarket, other onion site, etc.&gt;?](#hidserv)  
+[I'm having trouble accessing &lt;name of hidden service&gt;.](#onion_trouble)
 
-<p>(The way Tor is is implemented in this app can conflict with the way iOS handles "sleeping" apps. This problem sometimes happens when the phone goes to sleep or if you go to another app and then come back.)</p>
-<h3>The app is stuck on &ldquo;Connecting&hellip;&rdquo;</h3>
-<p>Try <a href="http://support.apple.com/kb/ht5137">force-quitting the app</a> and opening it again.</p>
+[force_quit]: http://support.apple.com/kb/ht5137
 
+---
 
-<p>(Your network provider may be blocking connections to Tor. If you are an advanced Tor user and would like to try using "bridge" nodes to access Tor:  see the "<b>Using Bridges</b>" section below.)</p>
+<a name="stuck"/>
+## I'm stuck on the loading screen
 
-<hr />
+Try [force-quitting the app][force_quit] and opening it again.
 
-<h3 id="streaming">Can I use this to access &lt;Netflix, Pandora, BBC streaming, other streaming service, etc.&gt;?</h3>
-<p><b>No.</b> These services generally require using a dedicated app (instead of a web browser) to access streaming content on mobile devices. Using Onion Browser to access these streams is not currently supported.</p>
+(Your network provider may be blocking connections to Tor. If you are an advanced Tor user and would like to try using "bridge" nodes to access Tor: see the [**Using Bridges**](#bridges) section below.)
 
-<h3 id="hidserv">How do I access &lt;Silk Road, BlackMarket, other hidden service, etc.&gt;?</h3>
-<p>Due to the secrecy of these sites and the <a href="https://trac.torproject.org/projects/tor/wiki/doc/HiddenServiceNames">semi-random &ldquo;.onion&rdquo; domain name</a>, it is often hard to know the address of the site you&rsquo;re looking for and if the site you’re going to is the real deal or if it’s a fake.</p>
-<p>But I&rsquo;m not a qualified directory for &ldquo;.onion&rsquo; websites and likely don&rsquo;t use the hidden website you are asking about. For what it’s worth, Onion Browser does come with several built-in bookmarks that I&rsquo;ve selected and some of these do contain links to a variety of ".onion" sites, curated by folks around the internet. &ldquo;The Cleaned Hidden Wiki&rdquo; and &ldquo;Reddit /r/onions&rdquo; are both good places to start.</p>
-<p>Searching the internet (via <a href="https://duckduckgo.com/">DuckDuckGo</a> or Google) or checking Wikipedia (for more prominent sites) will be your best bet.</p>
+---
 
-<h3 id="onion_trouble">I'm having trouble accessing &lt;name of hidden service&gt;.</h3>
-<p>First make sure your iOS device is updating it's time automatically (Settings&rarr;General&rarr;Date &amp; Time&rarr;Set Automatically), since connections to .onion sites require accurate system time.</p>
-<p>Second, try accessing another hidden service &mdash; such as <a href="http://tigas3l7uusztiqu.onion/onionbrowser/">the hidden service for the Onion Browser website</a> (<code>tigas3l7uusztiqu.onion/onionbrowser</code>) or the <a href="http://idnxcnkne4qt76tg.onion/">hidden service for the Tor Project website</a> (<code>idnxcnkne4qt76tg.onion</code>) &mdash; to see if it's an issue with the hidden service you're trying to use. If you can connect to other services, the one you are trying to access may be down. As mentioned <a href="https://blog.torproject.org/blog/tor-weekly-news-%E2%80%94-january-29th-2014">the Tor Help Desk Roundup in this post,</a> "Hidden services are solely under the responsibility of their operators and they are the only one that can do something when a hidden service goes offline."</blockquote>
+<a name="streaming"/>
+## Can I use this to access &lt;Netflix, Pandora, BBC streaming, other streaming service, etc.&gt;?
 
-<hr />
+**No.** These services generally require using a dedicated app (instead of a web browser) to access streaming content on mobile devices. Using Onion Browser to access these streams is not supported, and attempts to use these sites may reveal your real IP address.
 
-<h3 id="refund">Still doesn’t work. Can I get a refund?</h3>
-<p>Apple can give you a refund if the app isn’t working for you. <a href="http://www.imore.com/how-to-get-refund-itunes-app-store">Click here for info on how to request a refund.</a></p>
-<p>There's no guarantee that Apple will provide a refund in every case, but it’s still worth trying if you’ve tried everything else. Other issues with the App Store or your Apple ID should <a href="http://www.apple.com/support/itunes/contact/">go to Apple iTunes Support</a>.</p>
-</section>
-<section id="bridges">
-<h3>Using Bridges</h3>
+<a name="hidserv"/>
+## How do I access &lt;Silk Road, BlackMarket, other onion site, etc.&gt;?
+
+Due to the secrecy of some onion sites and the <a href="https://trac.torproject.org/projects/tor/wiki/doc/HiddenServiceNames">semi-random &ldquo;.onion&rdquo; domain name</a>, it is often hard to know the address of the site you&rsquo;re looking for and if the site you’re going to is the real deal or if it’s a fake.
+
+We do not provide a directory for &ldquo;.onion&rsquo; websites and cannot direct you to the onion site you are asking about. For what it’s worth, Onion Browser does come with several built-in bookmarks, including several well-known onion sites.
+
+<a name="onion_trouble"/>
+## I'm having trouble accessing &lt;name of hidden service&gt;.
+
+First make sure your iOS device is updating it's time automatically (Settings&rarr;General&rarr;Date &amp; Time&rarr;Set Automatically), since connections to .onion sites require accurate system time.
+
+Second, try accessing another hidden service &mdash; such as <a href="http://tigas3l7uusztiqu.onion/onionbrowser/">the hidden service for the Onion Browser website</a> (<code>tigas3l7uusztiqu.onion/onionbrowser</code>) or the <a href="http://idnxcnkne4qt76tg.onion/">hidden service for the Tor Project website</a> (<code>idnxcnkne4qt76tg.onion</code>) &mdash; to see if it's an issue with the hidden service you're trying to use. If you can connect to other services, the one you are trying to access may actually be offline &mdash; which is not an Onion Browser issue.
+
+As mentioned <a href="https://blog.torproject.org/blog/tor-weekly-news-%E2%80%94-january-29th-2014">the Tor Help Desk Roundup in this post,</a> "Hidden services are solely under the responsibility of their operators and they are the only one that can do something when a hidden service goes offline."
+
+---
+
+<a name="bridges"/>
+## Using Bridges
+
 <p>If you are in an area where Tor traffic might be blocked, bridges <i>might</i> help with connection issues. (Note, networks and countries that block Tor via <a href="https://blog.torproject.org/category/tags/deep-packet-inspection">deep packet inspection</a> will still render the app unusable.) For more information, read <a href="https://www.torproject.org/docs/bridges.html">the Tor Project's documentation on bridges</a>.</p>
 <p>You can add bridges to Onion Browser in a couple ways::</p>
 <ul>
@@ -48,4 +62,4 @@
 <a href="https://raw.githubusercontent.com/wiki/mtigas/OnionBrowser/files/bridges_2.png"><img width="50" src="https://raw.githubusercontent.com/wiki/mtigas/OnionBrowser/files/bridges_2.png"></a></li>
 
 </ol>
-<p>If you find that the app gets stuck at "Connecting..." and it did not before, go back to the bridges menu, double-check your work, and then restart the app. If this still happens, remove all bridge lines and then restart the app.</p>
+<p>If you find that the app still gets stuck while conncting, go back to the bridges menu, double-check your work, and then restart the app. You can also try switching back to "No Bridges" or try another one of the built-in bridge types.</p>
