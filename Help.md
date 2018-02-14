@@ -30,25 +30,22 @@
 </section>
 <section id="bridges">
 <h3>Using Bridges</h3>
-<p>In a nutshell, bridges allow you to connect to Tor via unpublished relays &mdash; if you are in an area where Tor traffic might be blocked, this <i>might</i> help with connection issues. (Note, networks and countries that block Tor via <a href="https://blog.torproject.org/category/tags/deep-packet-inspection">deep packet inspection</a> will still render the app unusable.) For more information, read <a href="https://www.torproject.org/docs/bridges.html">the Tor Project's documentation on bridges</a>.</p>
-<p>Onion Browser has a (very rough) interface for configuring the use of Tor bridges. There are two ways to access this menu:</p>
-<ul><li><b>While &ldquo;Connecting&hellip;&rdquo; as the app starts up</b>: Press the "options" button in the toolbar.</li>
-<li><b>Any time after the app has initially connected</b>: Press the "options" button in the toolbar to bring up the Settings menu. Scroll down to the bottom and press the button to access the bridges menu.</li>
+<p>If you are in an area where Tor traffic might be blocked, bridges <i>might</i> help with connection issues. (Note, networks and countries that block Tor via <a href="https://blog.torproject.org/category/tags/deep-packet-inspection">deep packet inspection</a> will still render the app unusable.) For more information, read <a href="https://www.torproject.org/docs/bridges.html">the Tor Project's documentation on bridges</a>.</p>
+<p>You can add bridges to Onion Browser in a couple ways::</p>
+<ul>
+<li><b>The first time you open Onion Browser</b>: Press "Use Bridges" on the screen that mentions bridges.</li>
+<li><b>While connecting as the app starts up</b>: Press the gear icon in the upper-right of the loading screen.</li>
+<li><b>Any time after the app has initially connected</b>: Press the "options" button in the toolbar and click on "Bridge Configuration".</li>
 </ul>
-<p>How to configure bridges:</p>
+<p>We recommend the use of the built-in "obfs4" and "meek" bridges. If you still can't connect, you can try using custom bridges that you can get from the Tor Project website:</p>
 <ol>
-<li>Visit <a href="https://bridges.torproject.org/">https://bridges.torproject.org/</a> and complete the CAPTCHA on the page. You will then see a page (like the image below) that contains several "bridge lines". Write this down somewhere or keep this page on-hand somewhere. (If you have trouble with this page and have a GMail or Yahoo e-mail address, you can follow the alternative instructions on that page to receive "bridge lines" via e-mail.)<br>
-<img style="border:1px solid #000" src="https://cdn.tig.as/files/20120909/bridges000.png"></li>
-<li>Open the Bridges menu as per the bullet points above.<br>
-[[/files/bridges1.png|bridges]]
-<li>Tap "Edit" to and then the "+" sign to add a line to this menu.<br>
-<a href="https://cdn.tig.as/files/20120909/bridges002.png"><img style="border:1px solid #000;width:50px" src="https://cdn.tig.as/files/20120909/bridges002-sm.png"></a></li>
-<li>Tap the item you just created to edit it.<br>
-<a href="https://cdn.tig.as/files/20120909/bridges003.png"><img style="border:1px solid #000;width:50px" src="https://cdn.tig.as/files/20120909/bridges003-sm.png"></a></li>
-<li>Go back to the "bridge lines" you got in Step 1. For the first "bridge line", copy the address and port portion of the line &mdash; basically everything after the word "bridge" into the text box.<br>
-<a href="https://cdn.tig.as/files/20120909/bridges004.png"><img style="border:1px solid #000;width:50px" src="https://cdn.tig.as/files/20120909/bridges004-sm.png"></a></li>
-<li>Press "Done". Repeat steps 3-5 for each "bridge line" you got. The result should be something like the following screenshot. Press "Back". Restarting the app is optional but highly recommended to make sure you are actually using the newly-configured bridges.<br>
-<a href="https://cdn.tig.as/files/20120909/bridges005.png"><img style="border:1px solid #000;width:50px" src="https://cdn.tig.as/files/20120909/bridges005-sm.png"></a></li>
+<li>Visit <a href="https://bridges.torproject.org/">https://bridges.torproject.org/</a> and complete the CAPTCHA on the page. You will then see a page (like the image below) that contains several "bridge lines". You can copy this text and send it to yourself. Alternatively, you can click the "Show QR Code" button and open and use your iPhone camera to use the QR code (in step 4 below).<br>
+[[/files/bridges_0.png|bridges]]</li>
+<li>Open the Bridges menu as per the bullet points above.</li>
+<li>Select "Custom Bridges" in the main bridge menu:<br>
+[[/files/bridges_1.png|bridges]]</li>
+<li>Paste the bridge lines into the lower text box (like the gray example text). Alternatively, you can click the camera icon in the upper-right and take a picture of the QR code from the page in step 1<br>
+[[/files/bridges_2.png|bridges]]</li>
 
 </ol>
 <p>If you find that the app gets stuck at "Connecting..." and it did not before, go back to the bridges menu, double-check your work, and then restart the app. If this still happens, remove all bridge lines and then restart the app.</p>
