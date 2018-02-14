@@ -40,12 +40,12 @@
 <p>We recommend the use of the built-in "obfs4" and "meek" bridges. If you still can't connect, you can try using custom bridges that you can get from the Tor Project website:</p>
 <ol>
 <li>Visit <a href="https://bridges.torproject.org/">https://bridges.torproject.org/</a> and complete the CAPTCHA on the page. You will then see a page (like the image below) that contains several "bridge lines". You can copy this text and send it to yourself. Alternatively, you can click the "Show QR Code" button and open and use your iPhone camera to use the QR code (in step 4 below).<br>
-[[[/files/bridges_0.png|bridges]]](/files/bridges_0.png)</li>
+<a href="https://raw.githubusercontent.com/wiki/mtigas/OnionBrowser/files/bridges_0.png"><img style="border:1px solid #000;width:50px" src="https://raw.githubusercontent.com/wiki/mtigas/OnionBrowser/files/bridges_0.png"></a></li>
 <li>Open the Bridges menu as per the bullet points above.</li>
 <li>Select "Custom Bridges" in the main bridge menu:<br>
-[<img style="border:1px solid #000;width:50px" src="https://raw.githubusercontent.com/wiki/mtigas/OnionBrowser/files/bridges_1.png"></a>](/files/bridges_1.png)</li>
+<a href="https://raw.githubusercontent.com/wiki/mtigas/OnionBrowser/files/bridges_1.png"><img style="border:1px solid #000;width:50px" src="https://raw.githubusercontent.com/wiki/mtigas/OnionBrowser/files/bridges_1.png"></a></li>
 <li>Paste the bridge lines into the lower text box (like the gray example text). Alternatively, you can click the camera icon in the upper-right and take a picture of the QR code from the page in step 1<br>
-[<img style="border:1px solid #000;width:50px" src="https://raw.githubusercontent.com/wiki/mtigas/OnionBrowser/files/bridges_2.png"></a>](/files/bridges_2.png)</li>
+<a href="https://raw.githubusercontent.com/wiki/mtigas/OnionBrowser/files/bridges_2.png"><img style="border:1px solid #000;width:50px" src="https://raw.githubusercontent.com/wiki/mtigas/OnionBrowser/files/bridges_2.png"></a></li>
 
 </ol>
 <p>If you find that the app gets stuck at "Connecting..." and it did not before, go back to the bridges menu, double-check your work, and then restart the app. If this still happens, remove all bridge lines and then restart the app.</p>
