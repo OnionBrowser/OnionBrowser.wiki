@@ -43,9 +43,9 @@
 <a href="https://raw.githubusercontent.com/wiki/mtigas/OnionBrowser/files/bridges_0.png"><img style="border:1px solid #000;width:50px" src="https://raw.githubusercontent.com/wiki/mtigas/OnionBrowser/files/bridges_0.png"></a></li>
 <li>Open the Bridges menu as per the bullet points above.</li>
 <li>Select "Custom Bridges" in the main bridge menu:<br>
-<a href="https://raw.githubusercontent.com/wiki/mtigas/OnionBrowser/files/bridges_1.png"><img style="border:1px solid #000;width:50px" src="https://raw.githubusercontent.com/wiki/mtigas/OnionBrowser/files/bridges_1.png"></a></li>
+<a href="https://raw.githubusercontent.com/wiki/mtigas/OnionBrowser/files/bridges_1.png"><img width="50" src="https://raw.githubusercontent.com/wiki/mtigas/OnionBrowser/files/bridges_1.png"></a></li>
 <li>Paste the bridge lines into the lower text box (like the gray example text). Alternatively, you can click the camera icon in the upper-right and take a picture of the QR code from the page in step 1<br>
-<a href="https://raw.githubusercontent.com/wiki/mtigas/OnionBrowser/files/bridges_2.png"><img style="border:1px solid #000;width:50px" src="https://raw.githubusercontent.com/wiki/mtigas/OnionBrowser/files/bridges_2.png"></a></li>
+<a href="https://raw.githubusercontent.com/wiki/mtigas/OnionBrowser/files/bridges_2.png"><img width="50" src="https://raw.githubusercontent.com/wiki/mtigas/OnionBrowser/files/bridges_2.png"></a></li>
 
 </ol>
 <p>If you find that the app gets stuck at "Connecting..." and it did not before, go back to the bridges menu, double-check your work, and then restart the app. If this still happens, remove all bridge lines and then restart the app.</p>
