@@ -40,7 +40,7 @@
 <li>Visit <a href="https://bridges.torproject.org/">https://bridges.torproject.org/</a> and complete the CAPTCHA on the page. You will then see a page (like the image below) that contains several "bridge lines". Write this down somewhere or keep this page on-hand somewhere. (If you have trouble with this page and have a GMail or Yahoo e-mail address, you can follow the alternative instructions on that page to receive "bridge lines" via e-mail.)<br>
 <img style="border:1px solid #000" src="https://cdn.tig.as/files/20120909/bridges000.png"></li>
 <li>Open the Bridges menu as per the bullet points above.<br>
-<a href="https://cdn.tig.as/files/20120909/bridges001.png"><img style="border:1px solid #000;width:50px" src="https://cdn.tig.as/files/20120909/bridges001-sm.png"></a></li>
+[[/files/bridges1.png|bridges]]
 <li>Tap "Edit" to and then the "+" sign to add a line to this menu.<br>
 <a href="https://cdn.tig.as/files/20120909/bridges002.png"><img style="border:1px solid #000;width:50px" src="https://cdn.tig.as/files/20120909/bridges002-sm.png"></a></li>
 <li>Tap the item you just created to edit it.<br>
