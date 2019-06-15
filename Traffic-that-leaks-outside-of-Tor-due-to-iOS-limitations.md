@@ -12,4 +12,4 @@ Due to limitations in UIWebView* and iOS, some types of network traffic are hand
 
 There is no currently-known way to bypass (3).
 
-This is not a comprehensive list; this is the current knowledge of the community and more HTML5 or iOS features may cause similar behavior. Enabling "Strict" mode, as noted above, can defend against all JavaScript-based vectors not listed here.
+This is not a comprehensive list; this is the current knowledge of the community and more HTML5 or iOS features may cause similar behavior. Enabling "Strict" mode, as noted above, disables JavaScript should provide adequate protection against JavaScript-based vectors not listed here.
