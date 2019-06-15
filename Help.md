@@ -1,3 +1,5 @@
+This page details some common issues in Onion Browser, and what you can do if you have any problems:
+
 ##### Table of Contents  
 FAQs:
 * [I'm stuck on the loading screen](#stuck)  
@@ -32,7 +34,7 @@ Try [force-quitting the app][force_quit] and opening it again.
 
 ## How do I access &lt;Silk Road, BlackMarket, other onion site, etc.&gt;?
 
-Due to the secrecy of some onion sites and the <a href="https://trac.torproject.org/projects/tor/wiki/doc/HiddenServiceNames">semi-random &ldquo;.onion&rdquo; domain name</a>, it is often hard to know the address of the site you&rsquo;re looking for and if the site you’re going to is the real deal or if it’s a fake.
+Due to the secrecy of some onion sites and the <a href="https://trac.torproject.org/projects/tor/wiki/doc/HiddenServiceNames">semi-random &ldquo;.onion&rdquo; domain name</a>, it is often hard to know the real address of the onion site, and if the site you’re going to is real or a fake.
 
 We do not provide a directory for &ldquo;.onion&rsquo; websites and cannot direct you to the onion site you are asking about. For what it’s worth, Onion Browser does come with several built-in bookmarks, including several well-known onion sites.
 
@@ -42,9 +44,7 @@ We do not provide a directory for &ldquo;.onion&rsquo; websites and cannot direc
 
 First make sure your iOS device is updating it's time automatically (Settings&rarr;General&rarr;Date &amp; Time&rarr;Set Automatically), since connections to .onion sites require accurate system time.
 
-Second, try accessing another hidden service &mdash; such as <a href="http://tigas3l7uusztiqu.onion/onionbrowser/">the hidden service for the Onion Browser website</a> (<code>tigas3l7uusztiqu.onion/onionbrowser</code>) or the <a href="http://idnxcnkne4qt76tg.onion/">hidden service for the Tor Project website</a> (<code>idnxcnkne4qt76tg.onion</code>) &mdash; to see if it's an issue with the hidden service you're trying to use. If you can connect to other services, the one you are trying to access may actually be offline &mdash; which is not an Onion Browser issue.
-
-As mentioned <a href="https://blog.torproject.org/blog/tor-weekly-news-%E2%80%94-january-29th-2014">the Tor Help Desk Roundup in this post,</a> "Hidden services are solely under the responsibility of their operators and they are the only one that can do something when a hidden service goes offline."
+Second, try accessing another hidden service &mdash; such as the <a href="http://idnxcnkne4qt76tg.onion/">hidden service for the Tor Project website</a> (<code>idnxcnkne4qt76tg.onion</code>) &mdash; to see if it's an issue with the hidden service you're trying to use. If you can connect to other services, the onion site you are trying to access may actually be offline. <a href="https://blog.torproject.org/blog/tor-weekly-news-%E2%80%94-january-29th-2014">The Tor Help Desk</a> has previously said that "hidden services are solely under the responsibility of their operators and they are the only one that can do something when a hidden service goes offline."
 
 ---
 
@@ -54,23 +54,8 @@ As mentioned <a href="https://blog.torproject.org/blog/tor-weekly-news-%E2%80%94
 
 If you are in an area where Tor traffic might be blocked, bridges <i>might</i> help with connection issues. (Note, networks and countries that block Tor via <a href="https://blog.torproject.org/category/tags/deep-packet-inspection">deep packet inspection</a> will still render the app unusable.) For more information, read <a href="https://www.torproject.org/docs/bridges.html">the Tor Project's documentation on bridges</a>.
 
-You can add bridges to Onion Browser in a couple ways:
+---
 
-* <b>The first time you open Onion Browser</b>: Press "Use Bridges" on the screen that mentions bridges.
-* <b>While connecting as the app starts up</b>: Press the gear icon in the upper-right of the loading screen.
-* <b>Any time after the app has initially connected</b>: Press the "options" button in the toolbar and click on "Bridge Configuration".
+## Other issues
 
-We recommend the use of the built-in "obfs4" and "meek" bridges. If you still can't connect, you can try using custom bridges that you can get from the Tor Project website:
-
-1. Visit <a href="https://bridges.torproject.org/">https://bridges.torproject.org/</a> and complete the CAPTCHA on the page. You will then see a page (like the image below) that contains several "bridge lines". You can copy this text and send it to yourself. Alternatively, you can click the "Show QR Code" button and open and use your iPhone camera to use the QR code (in step 4 below).  
-<a href="https://raw.githubusercontent.com/wiki/mtigas/OnionBrowser/files/bridges_0.png"><img style="border:1px solid #000;width:50px" src="https://raw.githubusercontent.com/wiki/mtigas/OnionBrowser/files/bridges_0.png"></a>
-
-2. Open the Bridges menu as per the bullet points above.
-
-3. Select "Custom Bridges" in the main bridge menu:  
-<a href="https://raw.githubusercontent.com/wiki/mtigas/OnionBrowser/files/bridges_1.png"><img width="50" src="https://raw.githubusercontent.com/wiki/mtigas/OnionBrowser/files/bridges_1.png"></a>
-
-4. Paste the bridge lines into the lower text box (like the gray example text). Alternatively, you can click the camera icon in the upper-right and take a picture of the QR code from the page in step 1  
-<a href="https://raw.githubusercontent.com/wiki/mtigas/OnionBrowser/files/bridges_2.png"><img width="50" src="https://raw.githubusercontent.com/wiki/mtigas/OnionBrowser/files/bridges_2.png"></a>
-
-If you find that the app still gets stuck while conncting, go back to the bridges menu, double-check your work, and then restart the app. You can also try switching back to "No Bridges" or try another one of the built-in bridge types.
+Please see https://github.com/OnionBrowser/OnionBrowser/issues for a current list of known bugs, other known issues, and new features in development.
