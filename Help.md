@@ -1,4 +1,6 @@
-This page details some common issues in Onion Browser, and what you can do if you have any problems:
+This page details some common issues in Onion Browser, and what you can do if you have any problems.
+
+Please see https://github.com/OnionBrowser/OnionBrowser/issues for a current list of known bugs, other known issues, and new features in development.
 
 ##### Table of Contents  
 FAQs:
