@@ -6,4 +6,5 @@
 ---
 
 **Security Advisories**:
+* [List of known traffic that may leak outside of Tor due to iOS](https://github.com/OnionBrowser/OnionBrowser/wiki/Traffic-that-leaks-outside-of-Tor-due-to-iOS-limitations)
 * [2019 178: sites with EV HTTPS certificates leak information via OCSP](https://github.com/OnionBrowser/OnionBrowser/wiki/2019-178:-sites-with-EV-HTTPS-certificates-leak-information-via-OCSP)
